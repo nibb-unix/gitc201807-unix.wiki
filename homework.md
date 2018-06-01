@@ -6,7 +6,7 @@
 
 トレーニングコースでのほとんどの操作はUNIXのコマンドラインで行います。UNIXのコマンドラインに慣れていない受講生は、テキストの以下の部分に目を通し、基本的なコマンドは把握しておいて下さい。
 
-https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/UNIX_pre.pdf[UNIX基礎（予習用）]
+https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/UNIX_pre.pdf [UNIX基礎（予習用）]
 
 . 上のテキストに目を通す
 
@@ -15,7 +15,7 @@ https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/UNIX_pre.pdf[
 . UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p10-11 に該当）
  - Macをお使いの場合は「アプリケーション - ユーティリティ - ターミナル」を起動して使うこと
 
- - Windowsをお使いの場合は https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/unix_env_windows.pdf[Windows UNIX環境構築ガイド] を参考のこと
+ - Windowsをお使いの場合は https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/unix_env_windows.pdf [Windows UNIX環境構築ガイド] を参考のこと
 
 +
 $ は入力待ちプロンプトです。その後ろを入力して、リターンで実行します +
@@ -45,11 +45,11 @@ $ pwd
 
 コースではR初心者向けの講義を行います。Rについての前提知識は不要ですが、以下の手順を実行した上で参加して下さい。その際、必要に応じて予習用テキストを参照して下さい。
 
-https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/R_intro.pdf[R入門（予習用）]
+https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/R_intro.pdf [R入門（予習用）]
 
 . （まだの方は）あなたのマシンにRをインストールして下さい。
 +
-http://www.r-project.org/[http://www.r-project.org/]
+http://www.r-project.org/ [http://www.r-project.org/]
 +
 にアクセスして、左のメニューからCRANを選び、日本のミラーサイトのどれか を選択してから、指示に従って自分のマシン向けのRをダウンロードして インストールします。
 +
