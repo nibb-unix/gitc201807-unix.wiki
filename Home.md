@@ -20,16 +20,16 @@
 
 カラー版PDF
 #### 7/5分
-* [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/0_overview.pdf)
-* [UNIX基本コマンド](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/1_unix.pdf)
-* [エディタとスクリプト](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/2_editor.pdf)
-* [R入門](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/3_r.pdf)
+* [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/0_overview.pdf)
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/1_unix.pdf)
+* [エディタとスクリプト](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/2_editor.pdf)
+* [R入門](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/3_r.pdf)
 
 #### 7/6分
-* [NGS基本データフォーマット](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/4_format.pdf)
-* [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/5_ngs.pdf)
-* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/6_text.pdf)
-* [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/7_bias.pdf)
+* [NGS基本データフォーマット](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/4_format.pdf)
+* [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/5_ngs.pdf)
+* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/6_text.pdf)
+* [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/7_bias.pdf)
 
 #### 演習および回答
 * [復習問題](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/ex.pdf)
