@@ -2,7 +2,7 @@
 
 基礎生物学研究所 ゲノムインフォマティクス・トレーニングコース 2018夏 準備編
 
-「UNIXとRの基礎」
+「UNIX・R・NGSの基本」
 
 [公式HP@基生研](http://www.nibb.ac.jp/training/2018-1st/)
 
@@ -20,7 +20,7 @@
 
 カラー版PDF
 #### 7/5分
-* [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/0_overview.pdf)
+* [ゲノムインフォマティクス・トレーニングコース概要]()
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/1_unix.pdf)
 * [エディタとスクリプト](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/2_editor.pdf)
 * [R入門](https://github.com/nibb-unix/gitc201807-unix/blob/master/documents/3_r.pdf)
