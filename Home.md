@@ -72,7 +72,7 @@ R
     - 高度なシェルスクリプト作成を目指す方に
 - [Rによる統計解析](https://www.ohmsha.co.jp/book/9784274067570/)
     - インストールから実際の解析まで
-- [Rの基礎とプログラミング技法](https://pub.maruzen.co.jp/book_magazine/book_data/search/9784621061312.html)
+- [Rの基礎とプログラミング技法](https://www.maruzen-publishing.co.jp/item/b294191.html)
     - Rプログラミングの基礎からパッケージ作成法まで
 - [次世代シークエンサーＤＲＹ解析教本](https://gakken-mesh.jp/book/detail/9784780909203.html)
     - Macを使った解析の基本、Mac購入から設定等の情報も
