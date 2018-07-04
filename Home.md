@@ -84,4 +84,4 @@ R
 * [[正誤表|Errata]]
 
 ## アンケート
-* [受講後、アンケートにご協力ください](https://goo.gl/forms/qdLBVbfeuG23sLUB3)
+* [受講後、アンケートにご協力ください](https://goo.gl/forms/qot2BImjEzJHf71G3)
