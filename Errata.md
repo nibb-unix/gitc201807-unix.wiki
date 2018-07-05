@@ -3,14 +3,14 @@
  コマンド部分
  - 誤： 
 ```
-cd backup
+$ cd backup
 ```
 
  - 正： 
 ```
-mkdir backup
-cd backup
-cp -r ~/unixtest .
+$ mkdir backup
+$ cd backup
+$ cp -r ~/unixtest .
 ```
 
 
