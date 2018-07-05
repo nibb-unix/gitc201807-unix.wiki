@@ -8,6 +8,7 @@ $ cd backup
 
  - 正： 
 ```
+$ cd
 $ mkdir backup
 $ cd backup
 $ cp -r ~/unixtest .
