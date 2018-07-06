@@ -10,6 +10,8 @@ bias5 にログイン
 ファイルを作成
   [user@bias5-login ~] emacs exec_bowtie2.sh
 
+exec_bowtie2.sh の内容
+
   #!/bin/sh
   #PBS -l ncpus=8
   cd ${PBS_O_WORKDIR}
