@@ -35,6 +35,9 @@
 * [復習問題](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/ex.pdf)
 * [回答](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/ans.pdf)
 
+#### 講義資料補足
+* [[qsub　実行例|qsub-実行例]]
+
 #### サンプルデータ
 
 * [サンプルデータ](http://www.nibb.ac.jp/cproom/gitc/)
