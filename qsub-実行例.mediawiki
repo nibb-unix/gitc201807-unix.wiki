@@ -2,7 +2,7 @@
   % cd ~/data/5_ngs
   % scp ecoli.fastq ecoli_genome.fa username@bias5.nibb.ac.jp:
 
-bias 5にログイン
+bias5 にログイン
   % ssh username@bias5.nibb.ac.jp
   password: （パスワード）
   [user@bias5-login ~] （ログインした状態）
