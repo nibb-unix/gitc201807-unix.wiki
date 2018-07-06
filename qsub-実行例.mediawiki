@@ -4,9 +4,11 @@
 
 biasにログイン
   % ssh username@bias5.nibb.ac.jp
+  password: （パスワード）
+  [user@bias5-login ~] （ログインした状態）
 
 ファイルを作成
-  user@bias5-login  emacs exec_bowtie2.sh
+  [user@bias5-login ~] emacs exec_bowtie2.sh
 
   #!/bin/sh
   cd ${PBS_O_WORKDIR}
@@ -14,4 +16,6 @@ biasにログイン
   bowtie2 -U ecoli.fastq -x ecoli -S ecoli.sam
 
 qsub で実行
-  user@bias5-login qsub exec_bowtie2.sh
+  [user@bias5-login ~] qsub exec_bowtie2.sh
+実行状況の確認
+  [user@bias5-login ~] qstat
