@@ -1,4 +1,4 @@
-ファイルコピー
+ファイルコピー （ローカル端末上で）
   % cd data/5_ngs
   % scp ecoli.fastq ecoli_genome.fa username@bias5.nibb.ac.jp:
 
