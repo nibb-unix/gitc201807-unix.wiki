@@ -11,9 +11,10 @@ biasにログイン
   [user@bias5-login ~] emacs exec_bowtie2.sh
 
   #!/bin/sh
+  #PBS -l ncpus=8
   cd ${PBS_O_WORKDIR}
   bowtie2-build ecoli_genome.fa ecoli
-  bowtie2 -U ecoli.fastq -x ecoli -S ecoli.sam
+  bowtie2 -p 8 -U ecoli.fastq -x ecoli -S ecoli.sam
 
 qsub で実行
   [user@bias5-login ~] qsub exec_bowtie2.sh
