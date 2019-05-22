@@ -38,10 +38,6 @@
 #### 講義資料補足
 * [[qsub　実行例|qsub-実行例]]
 
-#### サンプルデータ
-
-* [サンプルデータ](http://www.nibb.ac.jp/cproom/gitc/)
-
 ## UNIX 環境の構築に関する資料
 
 PDF
